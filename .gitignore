@@ -1,0 +1,4 @@
+still-*.png
+__pycache__/
+_pad.wav
+_silent.mp4
